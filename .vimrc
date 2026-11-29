@@ -104,8 +104,10 @@ endif
 " KEY MAPPINGS
 " ============
 " NOTE: cannot use option as meta key or de-CH keyboard layout will not work properly
-" set macmeta
-set nomacmeta
+if has("macvim")
+    "set macmeta
+    set nomacmeta
+endif
 
 " move current line up/down with Opt-Up / Opt-Down
 " NOTE: Opt-Up and Opt-Down will not work in gvim on Mac OS X because of nomacmeta setting
