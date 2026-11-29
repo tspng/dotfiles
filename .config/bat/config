@@ -4,7 +4,7 @@
 
 # Specify desired highlighting theme. Run `bat --list-themes`
 # for a list of all available themes
---theme="Visual Studio Dark+"
+--theme="Nord"
 
 # Show Git modifications and file header (but no grid)
 --style="plain"
